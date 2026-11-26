@@ -2,94 +2,103 @@ Live Url:  https://aminbiography.github.io/medi-pharma/
   
 ---
 
-# Medi Pharma
+# Medi Pharma 
+## Pharmaceutical & Healthcare Website
 
-A responsive pharmaceutical company website concept built with HTML5, CSS3, and vanilla JavaScript. The website presents company information, pharmaceutical services, and contact details through a simple, structured interface.
+---
+
+A responsive pharmaceutical and healthcare company website built with HTML5, CSS3, and vanilla JavaScript. The website presents company information, pharmaceutical services, healthcare-related offerings, and contact details through a clean and structured interface.
 
 ## Overview
 
-Medi Pharma is a pharmaceutical website design that introduces a healthcare-focused company and highlights its services. It features a navigation menu, welcome banner, company overview, service descriptions, contact information, and an embedded Google Maps location.
+Medi Pharma is a pharmaceutical and healthcare website concept designed to introduce a company and showcase its services. It provides visitors with information about prescription medications, over-the-counter products, pharmaceutical consultations, and contact details.
 
-The website uses custom CSS styling and JavaScript to provide responsive navigation on smaller screens.
+The website features a navigation menu, welcome banner, company overview, service sections, contact information, and an embedded Google Maps display. Its responsive layout adapts the navigation and service presentation for smaller screens.
 
 ## Project Objective
 
-The primary objective of this project is to develop a clean, responsive pharmaceutical company website that presents essential business information and services in an accessible format.
+The primary objective of this project is to develop a responsive pharmaceutical and healthcare website that presents company information and service offerings in an accessible and organized format.
 
 The project aims to:
 
-- Create a structured website layout for a pharmaceutical company.
+- Create a professional website layout for a pharmaceutical and healthcare company.
 - Present company information through an About Us section.
-- Highlight pharmaceutical products and consultation services.
-- Provide accessible contact information for visitors.
-- Integrate an embedded Google Maps display.
+- Highlight prescription medications and over-the-counter products.
+- Introduce pharmaceutical consultation services.
+- Provide accessible contact information.
+- Integrate Google Maps for location display.
 - Implement responsive navigation for desktop and mobile screens.
-- Explore the practical use of HTML, CSS, and JavaScript in website development.
+- Explore practical applications of HTML, CSS, and JavaScript in front-end web development.
 
 ## Website Features
 
 ### 1. Header and Navigation
 
-- Medi Pharma brand name and navigation menu.
+- Medi Pharma brand identity.
 - Navigation links to About, Services, and Contact sections.
-- Hamburger menu for smaller screens.
+- Hamburger menu for mobile navigation.
 - JavaScript-powered menu toggle functionality.
 
 ### 2. Welcome Banner
 
-- Full-width hero section.
-- Background image with centered welcome text.
-- Background positioning and cover styling.
+- Hero section with a background image.
+- Centered welcome message.
+- Background image positioning and cover styling.
+- Text shadow for improved visual contrast.
 
 ### 3. About Us
 
 - Company introduction.
-- Description of pharmaceutical and healthcare objectives.
-- Centered content layout with readable typography.
+- Pharmaceutical and healthcare-focused description.
+- Information about the company's mission and service approach.
+- Centered content layout.
 
-### 4. Our Services
+### 4. Pharmaceutical & Healthcare Services
 
-The website highlights three main service categories:
+The website highlights three main service categories.
 
 **Prescription Medications**
 
-Provides information about prescription medications for different medical conditions.
+Presents information about prescription medications intended to address different medical conditions.
 
 **Over-the-Counter Products**
 
-Highlights non-prescription products, including vitamins, supplements, and personal care items.
+Highlights non-prescription products, including vitamins, supplements, and personal care products.
 
 **Pharmaceutical Consultation**
 
-Introduces consultation services covering medication usage, side effects, and health management guidance.
+Introduces consultation services covering medication usage, possible side effects, and health management guidance.
 
 ### 5. Contact Us
 
 - Email contact information.
 - Telephone contact information.
-- Embedded Google Maps display.
+- Embedded Google Maps location.
+- Dedicated contact section.
 
 ### 6. Footer
 
+- Company name.
 - Copyright information.
-- Company name and website footer styling.
+- Consistent footer styling.
 
-### 7. Responsive Design
+### 7. Responsive Web Design
 
 - CSS media queries for screens up to 768px.
-- Mobile navigation menu.
-- Vertically arranged service items on smaller screens.
-- Flexible layout using CSS Flexbox.
+- Mobile-friendly hamburger navigation.
+- Responsive service layout.
+- CSS Flexbox for content alignment.
+- Adaptable navigation and content presentation.
 
 ## Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Website structure and content |
-| CSS3 | Styling, layout, and responsive design |
-| Vanilla JavaScript | Hamburger menu interaction |
-| CSS Flexbox | Navigation and content alignment |
-| CSS Media Queries | Responsive screen layouts |
+| CSS3 | Styling and visual presentation |
+| Vanilla JavaScript | Interactive navigation |
+| CSS Flexbox | Layout and alignment |
+| CSS Media Queries | Responsive design |
 | Google Maps Embed | Location display |
 | External Image | Hero banner background |
 
@@ -102,7 +111,7 @@ medi-pharma/
 └── README.md
 ```
 
-The supplied implementation places the HTML, CSS, and JavaScript together in a single HTML document.
+The supplied implementation contains HTML, CSS, and JavaScript together in a single HTML document.
 
 ## Getting Started
 
@@ -110,17 +119,15 @@ The supplied implementation places the HTML, CSS, and JavaScript together in a s
 
 - A modern web browser.
 - A code editor such as Visual Studio Code.
-- Git (optional, for cloning the repository).
+- Git (optional).
 
-### Installation
-
-Clone the repository:
+### Clone the Repository
 
 ```bash
 git clone https://github.com/aminbiography/medi-pharma.git
 ```
 
-Navigate to the project directory:
+### Navigate to the Project Directory
 
 ```bash
 cd medi-pharma
@@ -128,25 +135,23 @@ cd medi-pharma
 
 ### Run the Website
 
-Open `index.html` in your preferred web browser.
+Open `index.html` in a web browser.
 
-Alternatively, use the Live Server extension in Visual Studio Code to preview the website locally.
+Alternatively, use the Live Server extension in Visual Studio Code to run the website locally.
 
 ## Website Navigation
 
-The navigation menu provides access to the following sections:
-
-| Navigation Item | Section |
+| Navigation | Description |
 |---|---|
-| About | Company introduction |
-| Services | Pharmaceutical service descriptions |
-| Contact | Contact information and map |
+| About | Introduces the company |
+| Services | Presents pharmaceutical and healthcare services |
+| Contact | Displays contact information and an embedded map |
 
-## Implementation Details
+## Key Implementation Details
 
-### Responsive Navigation
+### JavaScript Navigation
 
-The hamburger menu uses a JavaScript function to toggle the `active` class on the navigation menu.
+The `toggleMenu()` function controls the mobile navigation menu by adding or removing the `active` CSS class.
 
 ```javascript
 function toggleMenu() {
@@ -155,9 +160,9 @@ function toggleMenu() {
 }
 ```
 
-### Responsive Layout
+### Responsive Design
 
-A CSS media query changes the navigation and service layout on screens with a maximum width of 768px.
+A CSS media query adjusts the navigation and service layout for screens with a maximum width of 768px.
 
 ```css
 @media (max-width: 768px) {
@@ -189,16 +194,23 @@ A CSS media query changes the navigation and service layout on screens with a ma
 
 ## Project Scope
 
-Medi Pharma is a front-end website design project. It demonstrates company presentation, service information, contact details, responsive navigation, and embedded map integration.
+Medi Pharma is a front-end pharmaceutical and healthcare website design project. It demonstrates company presentation, service information, responsive navigation, contact details, and map integration.
 
-The supplied implementation does not include online medicine purchasing, prescription processing, user authentication, appointment booking, payment processing, or a backend database.
+The supplied implementation does not include:
+
+- Online medicine purchasing.
+- Prescription submission or processing.
+- Patient registration or authentication.
+- Appointment booking.
+- Online payment processing.
+- Backend database integration.
 
 ## Author
 
 **Mohammad Aminul Islam**
 
 - GitHub: [@aminbiography](https://github.com/aminbiography)
-- Repository: [medi-pharma](https://github.com/aminbiography/medi-pharma)
+- Repository: [Medi Pharma](https://github.com/aminbiography/medi-pharma)
 
 ## License
 
@@ -210,8 +222,6 @@ See the [LICENSE](LICENSE) file for the complete license terms.
 
 ---
 
----
-
-#MediPharma #PharmaceuticalWebsite #HealthcareWebsite #PharmacyWebsite #HTML #HTML5 #CSS #CSS3 #JavaScript #VanillaJavaScript #ResponsiveWebDesign #FrontendDevelopment #WebDevelopment #WebDesign #Flexbox #CSSMediaQueries #GoogleMaps #GitHub #MohammadAminulIslam
+#MediPharma #PharmaceuticalWebsite #HealthcareWebsite #PharmacyWebsite #PharmaceuticalServices #HealthcareServices #HTML #HTML5 #CSS #CSS3 #JavaScript #VanillaJavaScript #ResponsiveWebDesign #FrontendDevelopment #WebDevelopment #WebDesign #Flexbox #CSSMediaQueries #GoogleMaps #GitHub #MohammadAminulIslam
 
 ---
