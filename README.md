@@ -1,10 +1,10 @@
-Live Url:  https://aminbiography.github.io/medi-pharma/
-  
----
-
 # Medi Pharma 
 ## Pharmaceutical & Healthcare Website
 
+---
+
+Live Url:  https://aminbiography.github.io/medi-pharma/
+  
 ---
 
 A responsive pharmaceutical and healthcare company website built with HTML5, CSS3, and vanilla JavaScript. The website presents company information, pharmaceutical services, healthcare-related offerings, and contact details through a clean and structured interface.
