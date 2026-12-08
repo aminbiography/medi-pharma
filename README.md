@@ -81,9 +81,15 @@ cd medi-pharma
 - Vanilla JavaScript (hash routing and DOM interactions)
 - Google Fonts and illustrative Unsplash images
 
-## Important scope note
+---
 
-This is a front-end website concept, not a functioning pharmacy or clinical platform. Product entries, contact details and service descriptions are illustrative. There is no backend, database, authentication, medicine ordering, prescription handling, confirmed appointment booking or payment processing. Appointment enquiries and contact messages only prepare email drafts. Hospital, clinic, pharmaceutical and pharmacy information is illustrative until verified and connected to real providers and licensed operations. The contact form opens a prefilled email draft; it does not store or transmit form data itself. Website content is not medical advice and does not replace a qualified healthcare professional.
+### About This Application
+
+**Medi Pharma is a modern, integrated healthcare web application prototype** designed to demonstrate a unified digital experience across hospital services, clinical care, pharmaceutical solutions and pharmacy products.
+
+It represents a scalable digital healthcare concept that brings multiple healthcare services together within one cohesive platform.
+
+---
 
 ## Author
 
