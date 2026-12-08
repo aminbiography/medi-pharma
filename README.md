@@ -1,3 +1,10 @@
+<p align="center">    
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-21-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 21">
+  <img src="https://img.shields.io/static/v1?label=Development&amp;message=AI-Assisted&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Development - AI-Assisted">
+</p> 
+
+---
+
 # Medi Pharma
 
 A responsive pharmaceutical and healthcare website concept built with HTML5, CSS3 and vanilla JavaScript.
@@ -71,8 +78,7 @@ This is a front-end website concept, not a functioning pharmacy or clinical plat
 
 **Mohammad Aminul Islam**  
 GitHub: [@aminbiography](https://github.com/aminbiography)  
-Repository: [Medi Pharma](https://github.com/aminbiography/medi-pharma)
 
-## License
+---
 
-MIT License. See the repository for license terms.
+#MediPharma #Hospital #Pharmaceutical #Pharmacy #Clinic #Healthcare #HealthcareServices #MedicalServices #Medicine #Medicines #MedicalCare #PatientCare #HealthcareSolutions #HospitalManagement #PharmaceuticalIndustry #PharmacyServices #ClinicalCare #HealthcareProvider #MedicalSupport #HealthAndWellness #DigitalHealthcare #MedicalProducts #TrustedHealthcare #BetterHealthcare #HealthcareInnovation #HealthcareTechnology
