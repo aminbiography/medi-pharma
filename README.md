@@ -9,7 +9,11 @@
 
 A responsive pharmaceutical and healthcare website concept built with HTML5, CSS3 and vanilla JavaScript.
 
+---
+
 **Live URL:** https://aminbiography.github.io/medi-pharma/
+
+---
 
 ## Architecture
 
