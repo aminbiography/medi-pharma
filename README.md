@@ -2,6 +2,8 @@
 
 A responsive pharmaceutical and healthcare website concept built with HTML5, CSS3 and vanilla JavaScript.
 
+**Live URL:** https://aminbiography.github.io/medi-pharma/
+
 ## Architecture
 
 The website uses a **single HTML document** with hash-based client-side navigation. Every route is rendered from `index.html` using JavaScript; navigation changes the URL hash without a full-page reload.
